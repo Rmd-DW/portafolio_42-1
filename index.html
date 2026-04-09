@@ -20,7 +20,7 @@
 <body>
     <header>
         <div>
-            <img src="" alt="logotipo">
+            <img src="./assets/logo/Image (RM Logo).png" alt="logotipo">
         </div>
         <nav>
             <ul>
@@ -148,7 +148,7 @@
             <h2>Proyectos Destacados</h2>
             <p>Una selección de mis trabajos más recientes y destacados</p>
             <article>
-                <img src="proyecto-ux4all.jpg" alt="Personas trabajando en computadoras">
+                <img src="./assets/img/img-ux4all.png" alt="Personas trabajando en computadoras">
 
                 <div>
                     <h3>UX4ALL</h3>
@@ -170,7 +170,7 @@
             </article>
 
             <article>
-                <img src="proyecto-rediseno.jpg" alt="Personas colaborando">
+                <img src="./assets/img/img-rediseño-ai.png" alt="Personas colaborando">
 
                 <div>
                     <h3>REDISEÑO AI</h3>
@@ -192,7 +192,7 @@
             </article>
 
             <article>
-                <img src="proyecto-educativo.jpg" alt="Equipos de trabajo">
+                <img src="./assets/img/img-plataforma_educativa.png" alt="Equipos de trabajo">
 
                 <div>
                     <h3>PLATAFORMA EDUCATIVA</h3>
@@ -222,12 +222,26 @@
             </div>
             <div>
                 <!-- formula de contacto -->
-                <form action="">
-                    <input type="text" placeholder="Nombre completo" required>
-                    <input type="email" placeholder="Correo electrónico" required>
-                    <textarea placeholder="Mensaje" required></textarea>
-                    <button type="submit">Enviar</button>
-                </form>
+               <form action="https://formspree.io/f/tu_codigo_aqui" method="POST">
+        <div>
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre_usuario" placeholder="Ej: Roberto Munizaga" required>
+        </div>
+
+        <div>
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="correo_usuario" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje_usuario" rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+        </div>
+
+        <div>
+            <button type="submit">Enviar mensaje</button>
+        </div>
+    </form>
                 <!-- información de contacto -->
                 <div>
                     <h3>Información de contacto</h3>
